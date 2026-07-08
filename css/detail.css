@@ -84,3 +84,20 @@
         margin: 0 auto;
     }
 }
+.color-chip span {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.swatch-blue span { background-color: #2B6CB0; }
+.swatch-beige span { background-color: #EDF2F7; border: 1px solid var(--border-color); }
+
+.color-chip input:checked + span {
+    border-color: var(--primary-color);
+    transform: scale(1.1);
+}
