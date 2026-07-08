@@ -26,40 +26,245 @@
         </div>
     </section>
 
-    <section class="categories-section">
-        <div class="category-chip active">Todos</div>
-        <div class="category-chip">Vestidos</div>
-        <div class="category-chip">Camisetas</div>
-        <div class="category-chip">Vaqueros</div>
-    </section>
+<section class="categories-section">
+    <label class="category-chip">
+        <input type="radio" name="category" value="all" checked>
+        <span>Todos</span>
+    </label>
 
-    <main class="products-grid">
-        <article class="product-card">
-            <div class="card-image-container">
-                <a href="views/detail.html">
-                    <img src="storage/img/producto-1.jpg" alt="Vestido Casual Verano" class="product-img">
-                </a>
-                <button class="fav-btn" aria-label="Añadir a favoritos">
-                    <img src="https://api.iconify.design/lucide:heart.svg" alt="Favorito">
-                </button>
-            </div>
-            <div class="card-info">
-                <span class="card-category">Vestidos</span>
-                <h3 class="card-title"><a href="views/detail.html">Vestido Casual Verano</a></h3>
-                <div class="card-meta">
-                    <span class="card-price">$45.00</span>
-                    <div class="card-rating">
-                        <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
-                        <span>4.8</span>
-                    </div>
+    <label class="category-chip">
+        <input type="radio" name="category" value="Vestidos">
+        <span>Vestidos</span>
+    </label>
+
+    <label class="category-chip">
+        <input type="radio" name="category" value="Camisetas">
+        <span>Camisetas</span>
+    </label>
+
+    <label class="category-chip">
+        <input type="radio" name="category" value="Verano">
+        <span>Verano</span>
+    </label>
+</section>
+
+<main class="products-grid">
+
+    <article class="product-card category-Vestidos">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-1.jpg" alt="Vestido Casual Verano" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Vestidos</span>
+            <h3 class="card-title"><a href="views/detail.html">Vestido Casual Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 45.00</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.8</span>
                 </div>
             </div>
-        </article>
-        </main>
+        </div>
+    </article>
+
+    <article class="product-card category-Vestidos">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-1.jpg" alt="Vestido Casual Verano" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Vestidos</span>
+            <h3 class="card-title"><a href="views/detail.html">Vestido Casual Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 45.00</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.8</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Vestidos">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-1.jpg" alt="Vestido Casual Verano" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Vestidos</span>
+            <h3 class="card-title"><a href="views/detail.html">Vestido Casual Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 45.00</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.8</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Camisetas">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Camisetas</span>
+            <h3 class="card-title"><a href="views/detail.html">Camiseta Deportiva Grunge</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 29.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Camisetas">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Camisetas</span>
+            <h3 class="card-title"><a href="views/detail.html">Camiseta Deportiva Grunge</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 29.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Camisetas">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Camisetas</span>
+            <h3 class="card-title"><a href="views/detail.html">Camiseta Deportiva Grunge</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 29.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Verano">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Verano</span>
+            <h3 class="card-title"><a href="views/detail.html">Short de Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 51.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+        <article class="product-card category-Verano">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Verano</span>
+            <h3 class="card-title"><a href="views/detail.html">Short de Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 51.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card category-Verano">
+        <div class="card-image-container">
+            <a href="views/detail.html">
+                <img src="storage/img/producto-2.jpg" alt="Camiseta Deportiva" class="product-img">
+            </a>
+            <label class="fav-btn" aria-label="Añadir a favoritos">
+    <input type="checkbox" class="fav-checkbox">
+    <span class="heart-icon"></span>
+</label>
+        </div>
+        <div class="card-info">
+            <span class="card-category">Verano</span>
+            <h3 class="card-title"><a href="views/detail.html">Short de Verano</a></h3>
+            <div class="card-meta">
+                <span class="card-price">GTQ 51.99</span>
+                <div class="card-rating">
+                    <img src="https://api.iconify.design/lucide:star.svg" alt="Estrella" class="star-icon">
+                    <span>4.5</span>
+                </div>
+            </div>
+        </div>
+    </article>
+
+
+
+</main>
 
     <nav class="bottom-nav">
         <a href="index.html" class="nav-item active">
             <img src="https://api.iconify.design/lucide:home.svg" alt="Inicio">
+
             <span>Inicio</span>
         </a>
         <a href="views/checkout.html" class="nav-item">
