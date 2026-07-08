@@ -141,20 +141,23 @@
     align-items: center;
     z-index: 100;
 }
-/* Cuando el input oculto está seleccionado, muestra el modal hermano */
 .modal-pointer:checked ~ .modal-overlay {
     display: flex;
 }
 @media (min-width: 1024px) {
-    .detail-container, .checkout-container {
+    .products-grid, .detail-container, .checkout-container {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(4, 1fr); 
         gap: 40px;
         max-width: 1100px;
         margin: 40px auto;
         padding: 0 20px;
     }
-    .detail-header, .checkout-header {
+    
+    .detail-container, .checkout-container {
+        grid-template-columns: 1fr 1fr;
+    }
+    .home-header, .detail-header, .checkout-header, .search-section, .categories-section {
         max-width: 1100px;
         margin: 0 auto;
     }
