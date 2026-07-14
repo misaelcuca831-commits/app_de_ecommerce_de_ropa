@@ -1,0 +1,87 @@
+/* css/checkout.css */
+.checkout-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item-card {
+    display: flex;
+    gap: 16px;
+    background: var(--white);
+    padding: 16px;
+    margin: 16px 20px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+.cart-item-img { width: 80px; height: 100px; object-fit: cover; border-radius: var(--radius-sm); }
+
+.summary-box {
+    background: var(--white);
+    padding: 20px;
+    border-radius: var(--radius-md);
+    margin: 20px;
+}
+.summary-row { display: flex; justify-content: space-between; margin-bottom: 12px; font-size: 14px; }
+.summary-row.total { font-weight: 700; font-size: 16px; margin-top: 12px; }
+
+/* Trigger Visual como Botón */
+.pay-trigger-btn {
+    display: block;
+    background: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 16px;
+    margin: 0 20px 40px 20px;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Lógica del Modal Exitoso */
+.success-state { display: none; }
+.success-modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 110;
+}
+.success-state:checked ~ .success-modal-overlay {
+    display: flex;
+}
+.success-modal-content {
+    background: var(--white);
+    padding: 32px;
+    border-radius: var(--radius-md);
+    text-align: center;
+    max-width: 360px;
+    width: 90%;
+}
+.back-to-home-btn {
+    display: block;
+    margin-top: 24px;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 12px;
+    border-radius: var(--radius-sm);
+}
+@media (min-width: 1024px) {
+    .detail-container, .checkout-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+    .detail-header, .checkout-header {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}
